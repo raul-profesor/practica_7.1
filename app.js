@@ -11,7 +11,7 @@ var animals = {
     "lion": "roar",
     "bird": "tweet",
     "cerdo": "oing",
-    "gaviota": "aaaaaah!!",
+    "gaviota": "aaaaaah!!"
 }
 
 function getAnimal() {
