@@ -23,5 +23,5 @@ jobs:
     - name: Run Yarn
       run: yarn
 
-    - name: Run tests
-      run: yarn tests
+    - name: Run test
+      run: yarn test
