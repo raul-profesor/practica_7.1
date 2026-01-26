@@ -39,4 +39,4 @@ jobs:
           push: true
           tags: |
             curro2001rugbyer/practica_7.1:latest
-            ghcr.io/AlejandroFuenteGarcia/practica_7.1:latest
+            ghcr.io/alejandrofuentegarcia/practica_7.1:latest
