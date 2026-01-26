@@ -38,4 +38,4 @@ jobs:
        push: true
        tags: |
          victormcuevas/practica_7.1:latest
-         ghcr.io/VictorMCuevas/practica_7.1:latest
+         ghcr.io/${{ github.repository_owner }}/practica_7.1:latest
