@@ -38,5 +38,5 @@ jobs:
         file: ./Dockerfile
         push: true
         tags: |
-        curro2001rugbyer/practica_7.1:latest
-        ghcr.io/AlejandroFuenteGarcia/practica_7.1:latest
+          curro2001rugbyer/practica_7.1:latest
+          ghcr.io/AlejandroFuenteGarcia/practica_7.1:latest
