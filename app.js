@@ -9,8 +9,9 @@ var animals = {
     "bear": "growl",
     "frog": "croak",
     "lion": "roar",
-    "bird": "tweet"
-    "cerdo": "oing"
+    "bird": "tweet",
+    "cerdo": "oing",
+    "gaviota": "aaaaaah!!",
 }
 
 function getAnimal() {
