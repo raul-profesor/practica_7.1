@@ -10,7 +10,7 @@ var animals = {
     "frog": "croak",
     "lion": "roar",
     "bird": "tweet",
-    "tiger": "grr"
+    "tiger": "grrr"
 }
 
 function getAnimal() {
