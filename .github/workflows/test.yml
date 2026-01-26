@@ -11,15 +11,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       -name: Checkout repository
-        uses: actions/checkout@v2
+       uses: actions/checkout@v2
 
       -name: Use Node.js
-        uses: actions/setup-node@v1
-        with:
-          node-version: '18.x'
+       uses: actions/setup-node@v1
+       with:
+         node-version: '18.x'
 
       -name: Run Yarn
-        run: yarn
+       run: yarn
 
       -name: Run test
-        run: yarn test
+       run: yarn test
