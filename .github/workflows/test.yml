@@ -1,23 +1,27 @@
-name: Granja Animales Node.js CI  #
+name: Granja Animales Node.js CI
 
-on: #
+on:
   push:
-   branches:
+    branches:
       - main
   pull_request:
     branches:
       - main
-jobs: #
+
+jobs:
   build:
-    runs-on: ubuntu-latest #
-    steps: #
-    - name: Checkout repository # 
-      uses: actions/checkout@v2 #
+    runs-on: ubuntu-latest
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v3
+    
     - name: Use Node.js
-      uses: actions/setup-node@v1 #
+      uses: actions/setup-node@v3
       with:
         node-version: '18.x'
-    - name: Run Yarn #
+    
+    - name: Install dependencies
       run: yarn
+    
     - name: Run tests
       run: yarn test
