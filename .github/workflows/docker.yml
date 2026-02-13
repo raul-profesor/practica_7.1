@@ -32,4 +32,4 @@ jobs:
           file: ./Dockerfile
           push: true
           tags: | #
-          danieldelasheras/practica_7.1:latest
+            danieldelasheras/practica_7.1:latest
